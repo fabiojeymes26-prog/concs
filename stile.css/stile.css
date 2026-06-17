@@ -1,0 +1,455 @@
+/* Reset e Variáveis de Cores da Imagem */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --bg-dark-blue: #001a4d;     /* Azul de fundo das ofertas */
+    --header-blue: #002266;      /* Azul do cabeçalho */
+    --accent-orange: #ff7a00;    /* Laranja de destaque */
+    --light-gray: #e6e6e6;       /* Fundo da página */
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--light-gray);
+    color: #333;
+}
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Faixa Superior Preta */
+.top-bar {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    font-size: 0.8rem;
+}
+
+/* Header */
+header {
+    background-color: var(--header-blue);
+    color: white;
+    padding-top: 15px;
+}
+
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #00d2ff; /* Tom ciano do logo */
+}
+
+.logo small {
+    font-size: 0.6rem;
+    display: block;
+    color: white;
+}
+
+/* Barra de Busca */
+.search-box {
+    display: flex;
+    width: 45%;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.search-box button {
+    background-color: white;
+    border: none;
+    padding: 0 15px;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Ações do Header */
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-actions i {
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.cart-icon {
+    position: relative;
+}
+
+#cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: var(--accent-orange);
+    color: white;
+    font-size: 0.7rem;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9rem;
+}
+
+/* Menu de Categorias Horizontal */
+.nav-links {
+    background-color: #001845;
+    padding: 10px 0;
+}
+
+.nav-links ul {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Hero/Banner Principal (Gradiente Azul da foto) */
+.hero-section {
+    margin: 20px auto;
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #0055ff, #001133);
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.btn-orange {
+    background-color: var(--accent-orange);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero-image img {
+    max-width: 350px;
+    border-radius: 10px;
+}
+
+/* Seção de Círculos de Categorias */
+.categories {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.category-item {
+    cursor: pointer;
+}
+
+.category-item .circle {
+    width: 70px;
+    height: 70px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--header-blue);
+    margin-bottom: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.category-item span {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Grid de Ofertas Imperdíveis */
+.offers-section {
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.offers-header {
+    background-color: var(--accent-orange);
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+.offers-body {
+    background-color: var(--bg-dark-blue);
+    padding: 30px 20px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Card do Produto igual à imagem */
+.product-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card .stars {
+    color: #ffcc00;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.product-card h4 {
+    font-size: 0.9rem;
+    color: #333;
+    font-weight: normal;
+    height: 40px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.product-card .old-price {
+    font-size: 0.75rem;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.product-card .current-price {
+    font-size: 1.4rem;
+    color: var(--accent-orange);
+    font-weight: bold;
+}
+
+.product-card .payment-method {
+    font-size: 0.75rem;
+    color: #666;
+}
+
+/* Botão Laranja de Carrinho no canto inferior do card */
+.btn-cart-add {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: #24b33b; /* Botão verde de compra rápida da imagem original */
+    color: white;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-card:nth-child(even) .btn-cart-add {
+    background-color: #ffb700; /* Variação de cor amarela/laranja para outros botões */
+}
+
+/* Botão Ver Mais */
+.view-more-container {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.btn-view-more {
+    background-color: #001845;
+    color: white;
+    border: 1px solid #0033aa;
+    padding: 10px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Sidebar do Carrinho */
+.cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 350px;
+    height: 100%;
+    background-color: white;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    transition: 0.3s ease right;
+    z-index: 1000;
+}
+
+.cart-sidebar.active { right: 0; }
+
+.cart-header-sidebar {
+    background-color: var(--header-blue);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Rodapé */
+footer {
+    background-color: #000;
+    color: #aaa;
+    padding: 20px 0;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+/* Carrossel de Imagens */
+.carousel-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+.carousel {
+    flex: 1;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.carousel-inner {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    display: none;
+    padding: 20px;
+}
+
+.carousel-slide.active {
+    display: block;
+}
+
+.carousel-btn {
+    background-color: var(--accent-orange);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.carousel-btn:hover {
+    background-color: #ff6600;
+    transform: scale(1.1);
+}
+
+.carousel-btn i {
+    pointer-events: none;
+}
+
+/* Indicadores do Carrossel */
+.carousel-indicators {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.indicator.active {
+    background-color: var(--accent-orange);
+    width: 30px;
+    border-radius: 10px;
+}
+
+.indicator:hover {
+    background-color: #999;
+}
+
+@media (max-width: 768px) {
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .carousel-container {
+        gap: 10px;
+    }
+}

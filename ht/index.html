@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voltix | Tecnologia & Inovação</title>
+    <link rel="stylesheet" href="../stile.css/stile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Topo Preto Fino -->
+    <div class="top-bar">
+        <p>Frete grátis para todo o Brasil!</p>
+    </div>
+
+    <!-- Cabeçalho Principal -->
+    <header>
+        <div class="header-main container">
+            <div class="logo">
+                <h1>VOLTIX</h1>
+                <small>TECNOLOGIA & INOVAÇÃO</small>
+            </div>
+            
+            <!-- Barra de Busca Central -->
+            <div class="search-box">
+                <input type="text" placeholder="Busque por produtos, marcas...">
+                <button title="Buscar"><i class="fas fa-search"></i></button>
+            </div>
+
+            <!-- Ícones de Usuário e Carrinho -->
+            <div class="header-actions">
+                <i class="far fa-heart"></i>
+                <div class="cart-icon" onclick="toggleCart()">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="user-menu">
+                    <i class="far fa-user"></i>
+                    <span>Olá, Usuário <i class="fas fa-chevron-down"></i></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu de Navegação Inferior -->
+        <nav class="nav-links">
+            <div class="container">
+                <ul>
+                    <li><a href="#">ELETRÔNICOS</a></li>
+                    <li><a href="#">INFORMÁTICA</a></li>
+                    <li><a href="#">ELETRODOMÉSTICOS</a></li>
+                    <li><a href="#">SMARTPHONES</a></li>
+                    <li><a href="#">ESCRITÓRIO</a></li>
+                    <li><a href="#">GAMES</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="hero-section container">
+        <div class="hero-banner">
+            <div class="hero-text">
+                <h2>A SUA TECNOLOGIA<br>NO PRÓXIMO NÍVEL!</h2>
+                <p>Descubra as últimas novidades em Smartphones, Laptops, Gadgets e muito mais com Ofertas Imperdíveis.</p>
+                <a href="#" class="btn-orange">COMPRE AGORA <i class="fas fa-arrow-circle-right"></i></a>
+            </div>
+            <!-- Imagem ilustrativa simulando o ecossistema do banner -->
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=500" alt="Tecnologia">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorias Circulares -->
+    <section class="categories container">
+        <div class="category-item">
+            <div class="circle"><i class="fas fa-mobile-alt"></i></div>
+            <span>Smartphones</span>
+        </div>
+        <div class="category-item">
+            <div class="circle"><i class="fas fa-tablet-alt"></i></div>
+            <span>Tablets</span>
+        </div>
+        <div class="category-item">
+            <div class="circle"><i class="fas fa-laptop"></i></div>
+            <span>Notebooks</span>
+        </div>
+        <div class="category-item">
+            <div class="circle"><i class="fas fa-desktop"></i></div>
+            <span>Desktops</span>
+        </div>
+        <div class="category-item">
+            <div class="circle"><i class="fas fa-tv"></i></div>
+            <span>Monitores</span>
+        </div>
+        <div class="category-item">
+            <div class="circle"><i class="fas fa-gamepad"></i></div>
+            <span>Consoles</span>
+        </div>
+    </section>
+
+    <!-- Seção de Ofertas Imperdíveis -->
+    <section class="offers-section container">
+        <div class="offers-header">
+            <h3>OFERTAS IMPERDÍVEIS</h3>
+        </div>
+        <div class="offers-body">
+            <div class="carousel-container">
+                <button class="carousel-btn carousel-prev" onclick="moveSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel">
+                    <div class="carousel-inner">
+                        <!-- Slide 1 -->
+                        <div class="carousel-slide active">
+                            <div class="product-card">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400" alt="Notebook">
+                                <h4>Notebook Gamer Lenovo Gaming 3i Intel Core i5...</h4>
+                                <p class="old-price">De R$ 4.799,00</p>
+                                <p class="current-price">R$ 3.999,99</p>
+                                <p class="payment-method">À vista no PIX</p>
+                                <button class="btn-cart-add" title="Adicionar Notebook ao Carrinho" onclick="addToCart('Notebook Gamer Lenovo', 3999.99)"><i class="fas fa-shopping-basket"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-slide">
+                            <div class="product-card">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400" alt="PlayStation 5">
+                                <h4>Console Sony PlayStation 5 SSD 825GB + 2 Jogos</h4>
+                                <p class="old-price">De R$ 4.599,00</p>
+                                <p class="current-price">R$ 3.998,97</p>
+                                <p class="payment-method">À vista no PIX</p>
+                                <button class="btn-cart-add" title="Adicionar PlayStation ao Carrinho" onclick="addToCart('PlayStation 5', 3998.97)"><i class="fas fa-shopping-basket"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="carousel-slide">
+                            <div class="product-card">
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                                <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=400" alt="Headset">
+                                <h4>Headset Gamer Logitech G432 7.1 Surround</h4>
+                                <p class="old-price">De R$ 299,00</p>
+                                <p class="current-price">R$ 184,99</p>
+                                <p class="payment-method">À vista no PIX</p>
+                                <button class="btn-cart-add" title="Adicionar Headset ao Carrinho" onclick="addToCart('Headset Logitech G432', 184.99)"><i class="fas fa-shopping-basket"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn carousel-next" onclick="moveSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Indicadores do Carrossel -->
+            <div class="carousel-indicators">
+                <button class="indicator active" onclick="currentSlide(0)"></button>
+                <button class="indicator" onclick="currentSlide(1)"></button>
+                <button class="indicator" onclick="currentSlide(2)"></button>
+            </div>
+            
+            <div class="view-more-container">
+                <button class="btn-view-more">Ver mais</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrinho Lateral -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header-sidebar">
+            <h3>Seu Carrinho</h3>
+            <i class="fas fa-times close-btn" onclick="toggleCart()"></i>
+        </div>
+        <div id="cart-items">
+            <p style="padding: 20px; color: #777;">Seu carrinho está vazio.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>Total:</span>
+                <span id="cart-total">R$ 0,00</span>
+            </div>
+            <button class="btn-checkout">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Rodapé Azul Escuro -->
+    <footer>
+        <div class="footer-content container">
+            <p>&copy; 2026 VOLTIX. Todos os direitos reservados. Imagens meramente ilustrativas.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js/script.js"></script>
+</body>
+</html>
