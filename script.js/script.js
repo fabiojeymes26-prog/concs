@@ -91,4 +91,6 @@ function showSlide(n) {
     // Adiciona classe active ao slide e indicador atual
     slides[currentSlideIndex].classList.add('active');
     indicators[currentSlideIndex].classList.add('active');
+
+    
 }
